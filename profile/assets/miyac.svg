@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="270" viewBox="0 0 448 270" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Miyac</title>
+<desc id="desc">The Seven Seeds emblem between glowing lanterns.</desc>
+
+<path d="M0 0H448V270H0Z" fill="#02162C"/>
+<circle cx="224" cy="86" r="145" fill="#082137"/><circle cx="224" cy="86" r="113" fill="#102C42"/><circle cx="224" cy="86" r="87" fill="#18384C"/><path d="M0 101 Q96 179 224 145V270H0Z" fill="#02162C"/>
+    <path d="M15 24Q66 82 166 35M55 50V80M110 52V70" stroke="#D29454" stroke-width="2.7" fill="none"/>
+    <g transform="translate(55 93)"><path d="M0 -17L18 -8V13L0 22L-18 13V-8Z" fill="#E56332"/><path d="M0-17L8 -8V13L0 22L-8 13V-8Z" fill="#FFCC72"/><path d="M0 22v12" stroke="#FFCC72" stroke-width="3"/></g>
+    <g transform="translate(110 78) scale(.7)"><path d="M0 -17L18 -8V13L0 22L-18 13V-8Z" fill="#F4853F"/><path d="M0-17L8 -8V13L0 22L-8 13V-8Z" fill="#FFDE80"/><path d="M0 22v13" stroke="#FFCC72" stroke-width="4"/></g><g transform="translate(448 0) scale(-1 1)"><path d="M0 101 Q96 179 224 145V270H0Z" fill="#02162C"/>
+    <path d="M15 24Q66 82 166 35M55 50V80M110 52V70" stroke="#D29454" stroke-width="2.7" fill="none"/>
+    <g transform="translate(55 93)"><path d="M0 -17L18 -8V13L0 22L-18 13V-8Z" fill="#E56332"/><path d="M0-17L8 -8V13L0 22L-8 13V-8Z" fill="#FFCC72"/><path d="M0 22v12" stroke="#FFCC72" stroke-width="3"/></g>
+    <g transform="translate(110 78) scale(.7)"><path d="M0 -17L18 -8V13L0 22L-18 13V-8Z" fill="#F4853F"/><path d="M0-17L8 -8V13L0 22L-8 13V-8Z" fill="#FFDE80"/><path d="M0 22v13" stroke="#FFCC72" stroke-width="4"/></g></g>
+<path fill="#FFCC72" transform="translate(143 114) scale(0.87)" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z"/><path fill="#FFF0D2" transform="translate(91 132) scale(0.48)" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z"/><path fill="#FFF0D2" transform="translate(134 68) scale(0.41)" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z"/><g transform="translate(448 0) scale(-1 1)"><path fill="#FFCC72" transform="translate(143 114) scale(0.87)" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z"/><path fill="#FFF0D2" transform="translate(91 132) scale(0.48)" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z"/><path fill="#FFF0D2" transform="translate(134 68) scale(0.41)" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z"/></g>
+<g fill="none" transform="translate(160 26) scale(0.64)"><g fill="#ffcc72"><path d="M100 74C104 91 109 96 126 100C109 104 104 109 100 126C96 109 91 104 74 100C91 96 96 91 100 74Z"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(0.000000 100 100)"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(51.428571 100 100)"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(102.857143 100 100)"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(154.285714 100 100)"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(205.714286 100 100)"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(257.142857 100 100)"/><path d="M100 3C108 14 123 24 123 40C123 54 113 62 100 67C87 62 77 54 77 40C77 24 92 14 100 3Z" transform="rotate(308.571429 100 100)"/></g></g>
+<g fill="#FFEFD0" transform="translate(67.76 171) scale(0.48)"><path d="M0 117v-4l11-6V13L1 7V3h48l33 69 31-69h45v4l-10 6v94l10 6v4H99v-4l12-6V34L74 118h-7L25 33v74l13 6v4Z"/>
+<path d="M174 117v-4l12-6V13l-12-6V3h63v4l-12 6v94l12 6v4Z"/>
+<path d="M250 3h68v4l-12 6 26 44 25-44-12-6V3h43v4l-14 7-36 59v34l14 6v4h-68v-4l15-6V74l-38-61-11-6Z"/>
+<path transform="translate(5,0)" fill-rule="evenodd" d="M368 117v-4l12-6L428 2h27l47 105 12 6v4h-69v-4l13-6-8-19h-48l-8 19 14 6v4ZM425 30l-19 48h40Z"/>
+<path transform="translate(-5,0)" d="M655 10v36h-5C641 24 628 10 608 10c-23 0-35 19-35 49 0 31 13 51 35 51 18 0 33-14 42-38h5v37c-14 7-32 11-52 11-44 0-73-22-73-60 0-37 31-60 75-60 19 0 37 4 50 10Z"/></g>
+<path d="M34 14H414a20 20 0 0 0 20 20V236a20 20 0 0 0-20 20H34a20 20 0 0 0-20-20V34a20 20 0 0 0 20-20Z" fill="none" stroke="#FFCC72" stroke-width="2.2"/>
+<path d="M224 242l7 7-7 7-7-7Z" fill="#FFCC72"/><path d="M184 249H74M200 249H194M68 249H55" fill="none" stroke="#FFCC72" stroke-width="2"/><g transform="translate(448 0) scale(-1 1)"><path d="M184 249H74M200 249H194M68 249H55" fill="none" stroke="#FFCC72" stroke-width="2"/></g>
+
+</svg>
