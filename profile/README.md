@@ -26,6 +26,8 @@ We built [**The Whiteboard**](https://oddfieldproductions.com/#whiteboard) to mo
 
 We build our festival sites in HTML, CSS and JavaScript. Each site offers ticket alerts, vendor applications and performer submissions in English and Spanish.
 
-![28 commits and 8 merged pull requests across 6 private repositories.](./assets/activity.svg)
+![31 commits and 9 merged pull requests across 6 private repositories.](./assets/activity.svg)
 
-<sub>Private repository activity through December 28, 2026. Commit totals include merges on default branches.</sub>
+<sub>Private repository activity through December 29, 2026. Commit totals include merges on default branches.</sub>
+
+<!-- org-activity:v1 0ea2831e6fe128f97384ef22 eee1b7e76b4a53a409089c1c -->
